@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پیه‌سوز | صابون و شمع دست‌ساز، کاشان</title>
+<meta name="description" content="صابون سرد فرآیند با روغن زیتون و گلاب قمصر، و شمع موم زنبور و سویا. هر بچ با تاریخ قالب‌ریزی و آماده‌شدن به تقویم شمسی.">
+<meta name="theme-color" content="#2b2420">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="پیه‌سوز | صابون و شمع دست‌ساز">
+<meta property="og:description" content="قفسهٔ عمل‌آوری صابون با تاریخ شمسی و پیش‌خرید از هر بچ.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preload" href="fonts/arefruqaa-ar-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Samim.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-sm.webp 800w, img/hero.webp 1600w" imagesizes="(min-width: 900px) 55vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="./" aria-label="پیه‌سوز، صفحهٔ اصلی">
+      <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><path d="M10 44c7 7 37 7 44 0l-5 9H15z" fill="#c8902e"/><path d="M32 9c6 9 9 15 9 21.5a9 9 0 0 1-18 0C23 24 26 18 32 9z" fill="none" stroke="#2b2420" stroke-width="2.6" stroke-linejoin="round"/><path d="M32 23c2.4 4 3.4 6.4 3.4 8.6a3.4 3.4 0 0 1-6.8 0c0-2.2 1-4.6 3.4-8.6z" fill="#a4472b"/></svg>
+      <span>پیه‌سوز</span>
+    </a>
+    <nav aria-label="منوی اصلی">
+      <a href="#ghafase">قفسهٔ عمل‌آوری</a>
+      <a href="#saboon">صابون‌ها</a>
+      <a href="#sham">شمع‌ها</a>
+      <a href="#soal">پرسش‌ها</a>
+    </nav>
+    <button class="cartbtn" type="button" aria-controls="cart" aria-expanded="false">سبد <b id="cartCount">۰</b></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">کارگاه صابون و شمع · کاشان، محلهٔ سلطان امیر احمد</p>
+      <h1 class="display">صابونی که<br>شش هفته صبر کرده</h1>
+      <p class="lead">صابون‌های ما به روش سرد قالب‌ریزی می‌شوند و بعد روی قفسه می‌مانند تا آب‌شان برود و سفت و ملایم شوند. برای همین کنار هر بچ می‌نویسیم کِی ریخته شده و کِی آماده است.</p>
+      <div class="hero-act">
+        <a class="btn" href="#ghafase">ببینید چه چیزی آماده است</a>
+        <a class="link" href="#sham">شمع‌ها</a>
+      </div>
+      <p class="today">امروز <time id="todayFa"></time></p>
+    </div>
+    <figure class="hero-img">
+      <img src="img/hero.webp" srcset="img/hero-sm.webp 800w, img/hero.webp 1600w" sizes="(min-width: 900px) 55vw, 100vw" width="1600" height="1067" alt="قالب‌های صابون دست‌ساز که در کاغذ کرافت پیچیده شده‌اند">
+      <figcaption>بچ ۰۴۳، گلاب قمصر، بعد از پنج هفته روی قفسه</figcaption>
+    </figure>
+  </div>
+</section>
+
+<svg class="drip" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v8c-40 0-48 22-62 22s-14-22-60-22H980c-30 0-30 30-46 30s-12-30-44-30H520c-26 0-28 18-40 18s-16-18-40-18H180c-28 0-30 26-44 26S120 8 90 8H0z" fill="#2b2420"/></svg>
+
+<section id="ghafase" class="shelfsec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="display">قفسهٔ عمل‌آوری</h2>
+      <p>صابون سرد فرآیند باید چهار تا هشت هفته بماند. این‌جا وضعیت امروزِ هر بچ را می‌بینید. اگر بچی هنوز آماده نیست، می‌توانید از همان پیش‌خرید کنید تا روز آماده‌شدن برایتان کنار بگذاریم.</p>
+    </div>
+    <ol class="shelf" id="shelf" aria-live="polite"></ol>
+    <p class="note-small">تاریخ‌ها با تقویم شمسی و نسبت به امروز حساب می‌شوند. عددِ «مانده» یعنی چند قالب از آن بچ هنوز رزرو نشده.</p>
+  </div>
+</section>
+
+<section id="saboon" class="products">
+  <div class="wrap">
+    <div class="sec-head light">
+      <h2 class="display">صابون‌ها</h2>
+      <p>هر قالب حدود ۱۰۰ گرم است. چربی حیوانی، رنگ مصنوعی و عطر صنعتی نداریم.</p>
+    </div>
+    <div class="ledger">
+      <article class="item">
+        <img src="img/zeytoon.webp" width="900" height="600" loading="lazy" alt="یک قالب صابون سبز زیتونی و یک قالب سفید روی کف صابون">
+        <div class="item-body">
+          <span class="band">بچ ۰۴۱ · ۰۴۵</span>
+          <h3>کاستیل زیتون</h3>
+          <p>فقط روغن زیتون طارم، آب و سود. ساده‌ترین و ملایم‌ترین صابون ما؛ برای پوست خشک و بچه‌ها.</p>
+          <dl><div><dt>عمل‌آوری</dt><dd>۸ هفته</dd></div><div><dt>بو</dt><dd>بی‌بو</dd></div></dl>
+          <p class="price"><b>۱۸۵٬۰۰۰</b> تومان</p>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/shir.webp" width="600" height="900" loading="lazy" alt="قالب‌های صابون سفید و سبز روی سنگ مرمر">
+        <div class="item-body">
+          <span class="band">بچ ۰۴۲</span>
+          <h3>شیر بز و جو دوسر</h3>
+          <p>شیر بز تازهٔ دامداری نیاسر را یخ می‌زنیم و بعد با روغن ترکیب می‌کنیم تا نسوزد. جو آسیاب‌شده کمی لایه‌بردار است.</p>
+          <dl><div><dt>عمل‌آوری</dt><dd>۶ هفته</dd></div><div><dt>بو</dt><dd>شیری، خیلی کم</dd></div></dl>
+          <p class="price"><b>۲۱۰٬۰۰۰</b> تومان</p>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/roghan.webp" width="600" height="900" loading="lazy" alt="شیشهٔ قهوه‌ای روغن کنار یک صابون سفید روی تکه‌سنگ">
+        <div class="item-body">
+          <span class="band">بچ ۰۴۳</span>
+          <h3>گلاب قمصر</h3>
+          <p>به جای آب، گلاب دوآتشهٔ قمصر. بوی گل ملایم است و بعد از شستن روی پوست نمی‌ماند.</p>
+          <dl><div><dt>عمل‌آوری</dt><dd>۵ هفته</dd></div><div><dt>بو</dt><dd>گل محمدی</dd></div></dl>
+          <p class="price"><b>۲۳۵٬۰۰۰</b> تومان</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="sham" class="candles">
+  <div class="wrap candle-grid">
+    <div class="candle-list">
+      <h2 class="display">شمع‌ها</h2>
+      <p>موم زنبور از زنبوردارهای کوهپایهٔ کرکس و موم سویا. فتیله‌ها پنبه‌ای‌اند و سرب ندارند.</p>
+      <ul class="clist">
+        <li><img src="img/lane.webp" width="675" height="900" loading="lazy" alt="سه شمع باریک موم زنبور با بافت لانه‌زنبوری روی پارچهٔ سفید"><div><h3>شمع لانه، موم زنبور</h3><p>ورق موم را دور فتیله می‌پیچیم. جفتی، ۲۲ سانت.</p><p class="price"><b>۲۹۰٬۰۰۰</b> تومان</p></div></li>
+        <li><img src="img/sotoon.webp" width="600" height="900" loading="lazy" alt="شمع ستونی کرم و سفید کنار دو شمع فلزی کوچک"><div><h3>ستون دورنگ، سویا</h3><p>۴۰۰ گرم، دو لایه بدون بو. برای میز شام بلند.</p><p class="price"><b>۴۸۰٬۰۰۰</b> تومان</p></div></li>
+        <li><img src="img/jar.webp" width="600" height="900" loading="lazy" alt="سه شمع سفید در لیوان شیشه‌ای روی سینی چوبی"><div><h3>لیوانی بهارنارنج</h3><p>۱۸۰ گرم سویا با اسانس طبیعی بهارنارنج. لیوانش بعداً استکان می‌شود.</p><p class="price"><b>۳۴۵٬۰۰۰</b> تومان</p></div></li>
+      </ul>
+    </div>
+    <aside class="burn" aria-labelledby="burnT">
+      <h3 id="burnT">این شمع تا کی روشن می‌ماند؟</h3>
+      <form id="burnForm">
+        <label>نوع موم
+          <select id="wax"><option value="26">موم زنبور</option><option value="22" selected>سویا</option></select>
+        </label>
+        <label>وزن موم <output id="gOut">۱۸۰ گرم</output>
+          <input type="range" id="grams" min="60" max="600" step="20" value="180">
+        </label>
+        <label>هر شب چند ساعت؟ <output id="hOut">۳ ساعت</output>
+          <input type="range" id="hours" min="1" max="6" value="3">
+        </label>
+      </form>
+      <p class="burn-res"><b id="burnHours"></b> ساعت سوختن، یعنی حدود <b id="burnNights"></b> شب.<br>اگر از امشب روشنش کنید، حدوداً <b id="burnEnd"></b> تمام می‌شود.</p>
+      <p class="tip">بار اول آن‌قدر روشن بماند که سطح موم تا لبه آب شود؛ وگرنه شمع گود می‌سوزد.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="workshop">
+  <div class="wrap ws-grid">
+    <img src="img/kargah.webp" width="600" height="900" loading="lazy" alt="قرقرهٔ فتیلهٔ پنبه‌ای و لیوان‌های خالی شمع روی میز چوبی کارگاه">
+    <div class="notebook">
+      <p class="nb-title">از دفتر کارگاه</p>
+      <p>پیه‌سوز همان چراغ گِلی قدیمی است که با روغن زیتون یا پیه روشن می‌شد. مادربزرگ‌های کاشان هم صابون را با همان روغن می‌پختند. ما اسم را از آن چراغ برداشتیم، ولی روغن را گیاهی نگه داشتیم.</p>
+      <p>هفته‌ای دو بار قالب می‌ریزیم: شنبه‌ها صابون، سه‌شنبه‌ها شمع. هر بچ حداکثر ۶۰ قالب است؛ بیشتر از این، صابون‌ها روی قفسه جا نمی‌شوند.</p>
+      <p class="sign">— کارگاه پیه‌سوز</p>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2 class="display">سفارش چطور انجام می‌شود</h2>
+    <ol class="steplist">
+      <li><b>از قفسه یا فهرست انتخاب کنید.</b> اگر بچ آماده باشد همان هفته ارسال می‌شود.</li>
+      <li><b>سبد را با واتس‌اپ بفرستید.</b> متن سفارش با تاریخ‌ها خودش نوشته می‌شود.</li>
+      <li><b>کارت‌به‌کارت و ارسال.</b> پست پیشتاز به کل ایران، کاشان پیک همان روز.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="soal" class="faq">
+  <div class="wrap faq-grid">
+    <h2 class="display">پرسش‌ها</h2>
+    <div>
+      <details><summary>چرا صابون آماده را نمی‌فروشید که منتظر نمانم؟</summary><p>صابونی که زود از قفسه برداشته شود هنوز آب و قلیای آزاد دارد، زود آب می‌شود و پوست را خشک می‌کند. ترجیح می‌دهیم دیرتر بفرستیم.</p></details>
+      <details><summary>صابون‌ها را چقدر می‌شود نگه داشت؟</summary><p>تا یک سال، در جای خشک و دور از آفتاب. هرچه بیشتر بماند سفت‌تر و ماندگارتر می‌شود.</p></details>
+      <details><summary>برای مراسم و هدیهٔ سازمانی سفارش می‌گیرید؟</summary><p>بله، از ۳۰ عدد به بالا با برچسب اختصاصی. چون باید بچ جدا بریزیم، دست‌کم هفت هفته زودتر خبر بدهید.</p></details>
+      <details><summary>شمع‌ها دود می‌کنند؟</summary><p>اگر فتیله را هر بار تا ۵ میلی‌متر کوتاه کنید، نه. موم زنبور تقریباً بی‌دود است.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap ct">
+    <img src="img/shab.webp" width="600" height="900" loading="lazy" alt="دو شمع زرد روشن در اتاق تاریک">
+    <div>
+      <h2 class="display">کارگاه باز است</h2>
+      <p>شنبه تا چهارشنبه، ۱۰ تا ۱۸. پنجشنبه‌ها فقط با هماهنگی.</p>
+      <ul class="cinfo">
+        <li>تلفن و واتس‌اپ: <a href="tel:+989120000000" dir="ltr">0912 000 0000</a></li>
+        <li>اینستاگرام: <span dir="ltr">@pihsooz.demo</span></li>
+        <li>کاشان، خیابان علوی، کوچهٔ نمایشی</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="cart" id="cart" hidden>
+  <div class="cart-in" role="dialog" aria-modal="false" aria-labelledby="cartT">
+    <div class="cart-h"><h2 id="cartT">سبد شما</h2><button type="button" class="x" id="cartClose" aria-label="بستن سبد">×</button></div>
+    <ul id="cartList"></ul>
+    <p class="cart-sum">جمع: <b id="cartTotal">۰</b> تومان</p>
+    <a class="btn" id="cartSend" href="#" target="_blank" rel="noopener">فرستادن سفارش در واتس‌اپ</a>
+    <p class="note-small">نمونه است؛ پیام به یک شمارهٔ نمایشی می‌رود.</p>
+  </div>
+</div>
+
+<footer class="foot"><div class="wrap">
+  <p><b>پیه‌سوز</b> یک کارگاه فرضی است؛ این سایت نمونه‌کار طراحی <a href="https://mmhby6698-dot.github.io/shopino-web/">شاپینو</a> است. سفارش‌ها و پرداخت‌ها واقعی نیستند و اطلاعات تماس نمایشی است.</p>
+  <p class="cred">عکس‌ها از Pexels؛ فهرست در <a href="PHOTO-CREDITS.txt">PHOTO-CREDITS.txt</a></p>
+</div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
